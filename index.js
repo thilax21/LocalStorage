@@ -9,12 +9,12 @@ function saveName(){
 function getName(){
     const saveData=localStorage.getItem(`Name`)
     console.log(saveData)
-    const output=document.getElementById("output");
+    const output=document.getElementById("output").textContent=saveData;
 
 
 }
 
 function clearStorage(){
-    localStorage.removeItem(`Name`);
-    
+    localStorage.clear();    
+    output=document.getElementById("output").textContent=`All are clear`;
 }
